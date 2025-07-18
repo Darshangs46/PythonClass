@@ -17,3 +17,4 @@ print("Name is : {0} age:{1} salary:{2}".format(name, age, salary))
 txt=f"Nam is : {name} age:{age} salary:{salary}"
 print(txt)
 
+print("Darshan is {0} and his age is {1} and salary is {2}".format(name,age,salary))
