@@ -21,5 +21,5 @@ obj=ICICI()
 print("Rate of interest:",obj.roi())  # Output: Rate of interest: 7.5
   
 
-#Overload the method
+#Overload the method sachin
 
