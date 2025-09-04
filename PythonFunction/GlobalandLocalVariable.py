@@ -7,3 +7,4 @@ def func():
 
 func()
 print("Global variable",global_var)
+ 
